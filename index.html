@@ -1,0 +1,794 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Disha Dahiya - Data Analyst Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                      "on-error-container": "var(--on-error-container)",
+                      "surface-container-highest": "var(--surface-container-highest)",
+                      "surface-bright": "var(--surface-bright)",
+                      "on-primary-container": "var(--on-primary-container)",
+                      "surface-container": "var(--surface-container)",
+                      "on-surface": "var(--on-surface)",
+                      "tertiary-container": "var(--tertiary-container)",
+                      "background": "rgb(var(--background-rgb) / <alpha-value>)",
+                      "on-primary": "var(--on-primary)",
+                      "error": "var(--error)",
+                      "inverse-surface": "var(--inverse-surface)",
+                      "primary-fixed": "#dee2f6",
+                      "surface-container-high": "var(--surface-container-high)",
+                      "on-tertiary": "var(--on-tertiary)",
+                      "secondary-container": "var(--secondary-container)",
+                      "surface-container-low": "var(--surface-container-low)",
+                      "surface-tint": "var(--surface-tint)",
+                      "surface": "rgb(var(--surface-rgb) / <alpha-value>)",
+                      "on-primary-fixed": "#161b2a",
+                      "on-tertiary-fixed": "#001e2c",
+                      "error-container": "var(--error-container)",
+                      "secondary": "var(--secondary)",
+                      "on-surface-variant": "var(--on-surface-variant)",
+                      "on-secondary-fixed": "#111c2d",
+                      "on-error": "var(--on-error)",
+                      "on-secondary": "#263143",
+                      "on-primary-fixed-variant": "#424657",
+                      "on-tertiary-fixed-variant": "#004c69",
+                      "on-secondary-container": "var(--on-secondary-container)",
+                      "secondary-fixed-dim": "#bcc7de",
+                      "on-background": "var(--on-background)",
+                      "secondary-fixed": "#d8e3fb",
+                      "inverse-on-surface": "var(--inverse-on-surface)",
+                      "outline": "var(--outline)",
+                      "surface-dim": "var(--surface-dim)",
+                      "on-tertiary-container": "var(--on-tertiary-container)",
+                      "tertiary-fixed-dim": "#7bd0ff",
+                      "tertiary": "rgb(var(--tertiary-rgb) / <alpha-value>)",
+                      "tertiary-fixed": "#c4e7ff",
+                      "primary-container": "var(--primary-container)",
+                      "on-secondary-fixed-variant": "#3c475a",
+                      "primary-fixed-dim": "#c2c6da",
+                      "surface-variant": "var(--surface-variant)",
+                      "inverse-primary": "var(--inverse-primary)",
+                      "surface-container-lowest": "var(--surface-container-lowest)",
+                      "primary": "var(--primary)",
+                      "outline-variant": "rgb(var(--outline-variant-rgb) / <alpha-value>)"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "space-sm": "0.5rem",
+            "margin": "2rem",
+            "space-md": "1rem",
+            "space-xs": "0.25rem",
+            "space-xl": "3rem",
+            "gutter": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-lg": ["Inter"],
+            "headline-md": ["Inter"],
+            "headline-xl": ["Inter"],
+            "headline-sm": ["Inter"],
+            "label-md": ["JetBrains Mono"],
+            "body-sm": ["Inter"],
+            "label-sm": ["JetBrains Mono"],
+            "body-md": ["Inter"],
+            "body-lg": ["Inter"]
+          },
+          "fontSize": {
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+            "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "500" }],
+            "label-md": ["13px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+          }
+        },
+      },
+    }
+  </script>
+  
+<style>
+  :root {
+  --background-rgb: 245 247 250;
+  --surface-rgb: 255 255 255;
+  --outline-variant-rgb: 197 208 220;
+  --tertiary-rgb: 22 138 192;
+  /* LIGHT THEME */
+  --background: #f5f7fa;
+  --on-background: #172b3d;
+
+  --surface: #ffffff;
+  --on-surface: #172b3d;
+  --on-surface-variant: #526579;
+
+  --surface-container: #e9eef4;
+  --surface-container-low: #f1f4f8;
+  --surface-container-high: #e2e9f0;
+  --surface-container-highest: #d8e1eb;
+  --surface-container-lowest: #ffffff;
+
+  --surface-bright: #ffffff;
+  --surface-dim: #dce3eb;
+  --surface-variant: #e2e9f0;
+
+  --primary: #526579;
+  --primary-container: #dce8f4;
+  --on-primary: #ffffff;
+  --on-primary-container: #263b50;
+
+  --secondary: #647b91;
+  --secondary-container: #e1eaf2;
+  --on-secondary-container: #263b50;
+
+  --tertiary: #168ac0;
+  --tertiary-container: #d5efff;
+  --on-tertiary: #ffffff;
+  --on-tertiary-container: #00344d;
+
+  --outline: #8293a5;
+  --outline-variant: #c5d0dc;
+
+  --error: #ba1a1a;
+  --error-container: #ffdad6;
+  --on-error: #ffffff;
+  --on-error-container: #410002;
+
+  --inverse-surface: #293b4d;
+  --inverse-on-surface: #edf3f9;
+  --inverse-primary: #9acbff;
+  --surface-tint: #526579;
+}
+
+/* DARK THEME */
+html.dark {
+  --background-rgb: 5 20 36;
+  --surface-rgb: 5 20 36;
+  --outline-variant-rgb: 70 70 76;
+  --tertiary-rgb: 123 208 255;
+  --background: #051424;
+  --on-background: #d4e4fa;
+
+  --surface: #051424;
+  --on-surface: #d4e4fa;
+  --on-surface-variant: #aebed2;
+
+  --surface-container: #122131;
+  --surface-container-low: #0b1b2b;
+  --surface-container-high: #1b2b3c;
+  --surface-container-highest: #273647;
+  --surface-container-lowest: #020e1a;
+
+  --surface-bright: #2c3a4c;
+  --surface-dim: #051424;
+  --surface-variant: #273647;
+
+  --primary: #b5c9e2;
+  --primary-container: #354b63;
+  --on-primary: #20364d;
+  --on-primary-container: #dce8f8;
+
+  --secondary: #b5c9e2;
+  --secondary-container: #354b63;
+  --on-secondary-container: #dce8f8;
+
+  --tertiary: #7bd0ff;
+  --tertiary-container: #004c6c;
+  --on-tertiary: #00344d;
+  --on-tertiary-container: #bde9ff;
+
+  --outline: #8293a5;
+  --outline-variant: #46464c;
+
+  --error: #ffb4ab;
+  --error-container: #93000a;
+  --on-error: #690005;
+  --on-error-container: #ffdad6;
+
+  --inverse-surface: #d4e4fa;
+  --inverse-on-surface: #293b4d;
+  --inverse-primary: #526579;
+  --surface-tint: #b5c9e2;
+}
+</style>
+
+
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-tertiary selection:text-on-tertiary">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 shadow-sm">
+<div class="flex justify-between items-center w-full px-space-lg md:px-space-xl max-w-7xl mx-auto h-20">
+<a class="text-headline-md font-headline-md font-extrabold text-on-surface flex items-center gap-2" href="#home">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: &quot;FILL&quot; 1;">analytics</span>
+        Disha Dahiya
+      </a>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-tertiary transition-colors" href="#about">About</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-tertiary transition-colors" href="#skills">Skills</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-tertiary transition-colors" href="#projects">Projects</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-tertiary transition-colors" href="#education">Education</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-tertiary transition-colors" href="#achievements">Achievements</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-tertiary transition-colors" href="#contact">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<button aria-label="Toggle theme" class="p-2 rounded-full bg-surface-container hover:bg-surface-container-high text-tertiary transition-colors" id="theme-toggle">
+<span class="material-symbols-outlined" id="theme-icon">dark_mode</span>
+</button>
+<a class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-tertiary text-on-tertiary text-label-md font-label-md font-semibold hover:opacity-90 active:scale-95 transition-all shadow-sm" href="./Disha_Dahiya_Resume.pdf.pdf">
+<span class="material-symbols-outlined text-sm">description</span>
+          Resume
+        </a>
+<button class="md:hidden p-2 text-on-surface" id="mobile-menu-btn">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Menu -->
+<div class="hidden md:hidden bg-surface-container border-b border-outline-variant/30 px-space-lg py-4 flex flex-col gap-4" id="mobile-menu">
+<a class="text-label-md text-on-surface-variant" href="#about">About</a>
+<a class="text-label-md text-on-surface-variant" href="#skills">Skills</a>
+<a class="text-label-md text-on-surface-variant" href="#projects">Projects</a>
+<a class="text-label-md text-on-surface-variant" href="#education">Education</a>
+<a class="text-label-md text-on-surface-variant" href="#achievements">Achievements</a>
+<a class="text-label-md text-on-surface-variant" href="#contact">Contact</a>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative overflow-hidden pt-space-xl pb-24 md:py-32" id="home">
+<div class="max-w-7xl mx-auto px-space-lg md:px-space-xl grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-7 flex flex-col items-start gap-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-tertiary text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: &quot;FILL&quot; 1;">bolt</span>
+          Data Analyst | Excel • SQL • Python
+        </div>
+<h1 class="text-headline-xl font-headline-xl text-on-surface tracking-tight">
+          Hi, I'm <span class="text-tertiary">Disha Dahiya</span>
+</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-xl">
+          Commerce graduate passionate about data analytics, business intelligence and transforming raw data into meaningful insights. Currently building practical expertise in Advanced Excel, SQL and Python through hands-on projects.
+        </p>
+<div class="flex flex-wrap gap-4 pt-2">
+<a class="px-6 py-3 rounded-lg bg-tertiary text-on-tertiary font-semibold text-label-md hover:opacity-90 active:scale-95 transition-all flex items-center gap-2 shadow-lg shadow-tertiary/10" href="#projects">
+            View My Projects
+            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+<a class="px-6 py-3 rounded-lg bg-surface-container border border-outline-variant hover:border-tertiary text-on-surface font-semibold text-label-md active:scale-95 transition-all flex items-center gap-2" href="./Disha_Dahiya_Resume.pdf.pdf" download="Disha_Dahiya_Resume.pdf">
+            Download Resume
+            <span class="material-symbols-outlined text-sm">download</span>
+</a>
+</div>
+<div class="flex items-center gap-4 pt-4 text-on-surface-variant">
+<span class="text-label-sm uppercase tracking-wider">Connect:</span>
+<a aria-label="LinkedIn" class="p-2 rounded-full bg-surface-container hover:bg-surface-container-high hover:text-tertiary transition-colors" href="https://www.linkedin.com/in/dishadahiya1/" target="_blank">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a aria-label="GitHub" class="p-2 rounded-full bg-surface-container hover:bg-surface-container-high hover:text-tertiary transition-colors" href="https://github.com/dishadahiya1" target="_blank">
+<span class="material-symbols-outlined">code</span>
+</a>
+<a aria-label="Kaggle" class="p-2 rounded-full bg-surface-container hover:bg-surface-container-high hover:text-tertiary transition-colors" href="https://www.kaggle.com/dishadahiya1" target="_blank">
+<span class="material-symbols-outlined">database</span>
+</a>
+</div>
+</div>
+<div class="md:col-span-5 flex justify-center">
+<div class="relative w-72 h-72 md:w-80 md:h-80 rounded-2xl overflow-hidden border-2 border-outline-variant/50 shadow-2xl bg-surface-container group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A professional portrait of a focused young South Asian woman in smart casual attire, smiling gently against a sleek dark modern background with subtle bokeh lights. The lighting is soft and studio-quality, emphasizing clarity, ambition, and confidence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKAuW553NVhkT5rHTZzPR_AHoNBuxwI4l_CIy5mi_76KdJs5nlwQxqqu5D8wV_HM-lqu9yyjX-XIshfFwiJGbNEmHeYninoiofABNucjMUxJgwb8wdgTmgIyk62P9qnn1oRtBlbRiUAFUhqPj91tOvXpDFHHaepIz9_EB-SeinxXjKj87p13H7_yqlD6doktIDtrTmoH8OKBSzj5fI1R2NfBGHqdcHtzkBg5KaMb4AT1O2noNxXp33">
+<div class="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent opacity-60"></div>
+
+</div>
+</div>
+</div>
+</section>
+<!-- About Me Section -->
+<section class="py-24 bg-surface-container-low border-t border-outline-variant/20" id="about">
+<div class="max-w-7xl mx-auto px-space-lg md:px-space-xl">
+<div class="flex flex-col items-center text-center mb-16">
+<span class="text-label-md font-label-md text-tertiary uppercase tracking-widest mb-2">Background &amp; Vision</span>
+<h2 class="text-headline-lg font-headline-lg text-on-surface">About Me</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-6 bg-surface-container border border-outline-variant/30 p-8 rounded-xl shadow-lg relative">
+<div class="absolute top-4 right-4 text-tertiary opacity-20">
+<span class="material-symbols-outlined text-6xl">psychology</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-on-surface mb-4">Bridging Commerce &amp; Data Science</h3>
+<p class="text-body-lg text-on-surface-variant mb-6 leading-relaxed">
+            I am a B.Com (Hons.) graduate from <strong>Galgotias University</strong> with a solid foundation in finance, business operations, and commercial acumen. Recognizing the critical role data plays in modern enterprise decisions, I transitioned my focus toward technical analytics.
+          </p>
+<div class="space-y-4">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-tertiary mt-1">flag</span>
+<div>
+<h4 class="text-label-md font-semibold text-on-surface">Immediate Career Goal</h4>
+<p class="text-body-md text-on-surface-variant">Secure a challenging role as a Data Analyst or Business Analyst to drive actionable business outcomes.</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-tertiary mt-1">rocket_launch</span>
+<div>
+<h4 class="text-label-md font-semibold text-on-surface">Long-term Vision</h4>
+<p class="text-body-md text-on-surface-variant">Advance into Data Science and machine learning engineering, solving complex predictive problems.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="md:col-span-6 grid grid-cols-2 gap-4">
+<div class="bg-surface-container border border-outline-variant/30 p-6 rounded-xl flex flex-col justify-between">
+<span class="material-symbols-outlined text-tertiary text-3xl mb-4" style="font-variation-settings: &quot;FILL&quot; 1;">school</span>
+<div>
+<h4 class="text-headline-sm font-headline-sm text-on-surface">B.Com (Hons.)</h4>
+<p class="text-body-sm text-on-surface-variant mt-1">Galgotias University (2023 - 2026)</p>
+</div>
+</div>
+<div class="bg-surface-container border border-outline-variant/30 p-6 rounded-xl flex flex-col justify-between">
+<span class="material-symbols-outlined text-tertiary text-3xl mb-4" style="font-variation-settings: &quot;FILL&quot; 1;">trending_up</span>
+<div>
+<h4 class="text-headline-sm font-headline-sm text-on-surface">Analytical Focus</h4>
+<p class="text-body-sm text-on-surface-variant mt-1">Financial &amp; operational data modeling</p>
+</div>
+</div>
+<div class="col-span-2 bg-surface-container border border-outline-variant/30 p-6 rounded-xl flex items-center justify-between">
+<div>
+<h4 class="text-headline-sm font-headline-sm text-on-surface">Continuous Upskilling</h4>
+<p class="text-body-sm text-on-surface-variant mt-1">Imarticus Learning Data Science &amp; GenAI Program</p>
+</div>
+<span class="material-symbols-outlined text-tertiary text-4xl">verified_user</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-24 border-t border-outline-variant/20" id="skills">
+<div class="max-w-7xl mx-auto px-space-lg md:px-space-xl">
+<div class="flex flex-col items-center text-center mb-16">
+<span class="text-label-md font-label-md text-tertiary uppercase tracking-widest mb-2">Technical Competencies</span>
+<h2 class="text-headline-lg font-headline-lg text-on-surface">Skills &amp; Expertise</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Core Tools -->
+<div class="bg-surface-container border border-outline-variant/30 p-6 rounded-xl shadow-lg flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-3 mb-6">
+<div class="p-3 rounded-lg bg-tertiary-container text-tertiary">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">table_chart</span>
+</div>
+<div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Core Tools</h3>
+<p class="text-body-sm text-on-surface-variant">Foundational analysis stack</p>
+</div>
+</div>
+<div class="space-y-4">
+<div>
+<div class="flex justify-between text-label-md mb-1"><span class="text-on-surface">Advanced Excel</span><span class="text-tertiary">Confident</span></div>
+<div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden">
+<div class="bg-tertiary h-full rounded-full" style="width: 90%;"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-label-md mb-1"><span class="text-on-surface">SQL (MySQL)</span><span class="text-tertiary">Confident</span></div>
+<div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden">
+<div class="bg-tertiary h-full rounded-full" style="width: 85%;"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-label-md mb-1"><span class="text-on-surface">Python</span><span class="text-tertiary">Confident</span></div>
+<div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden">
+<div class="bg-tertiary h-full rounded-full" style="width: 80%;"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-6 pt-4 border-t border-outline-variant/20 flex flex-wrap gap-2">
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-label-sm font-label-sm text-on-surface-variant">XLOOKUP</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-label-sm font-label-sm text-on-surface-variant">Pivot Tables</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-label-sm font-label-sm text-on-surface-variant">Joins &amp; CTEs</span>
+</div>
+</div>
+<!-- Python Libraries -->
+<div class="bg-surface-container border border-outline-variant/30 p-6 rounded-xl shadow-lg flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-3 mb-6">
+<div class="p-3 rounded-lg bg-tertiary-container text-tertiary">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">code</span>
+</div>
+<div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Python Libraries</h3>
+<p class="text-body-sm text-on-surface-variant">Data manipulation &amp; visualization</p>
+</div>
+</div>
+<div class="space-y-4">
+<div>
+<div class="flex justify-between text-label-md mb-1"><span class="text-on-surface">Pandas &amp; NumPy</span><span class="text-secondary">Intermediate</span></div>
+<div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 75%;"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-label-md mb-1"><span class="text-on-surface">Matplotlib</span><span class="text-secondary">Beginner / Intermediate</span></div>
+<div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 65%;"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-label-md mb-1"><span class="text-on-surface">Seaborn</span><span class="text-secondary">Beginner / Intermediate</span></div>
+<div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 60%;"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-6 pt-4 border-t border-outline-variant/20 flex flex-wrap gap-2">
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-label-sm font-label-sm text-on-surface-variant">DataFrames</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-label-sm font-label-sm text-on-surface-variant">Statistical Plots</span>
+</div>
+</div>
+<!-- Future Learning Goals -->
+<div class="bg-surface-container border border-outline-variant/30 p-6 rounded-xl shadow-lg flex flex-col justify-between lg:col-span-1 md:col-span-2">
+<div>
+<div class="flex items-center gap-3 mb-6">
+<div class="p-3 rounded-lg bg-surface-container-highest text-on-surface-variant">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">near_me</span>
+</div>
+<div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Future Learning Goals</h3>
+<p class="text-body-sm text-on-surface-variant">Upcoming skill expansion roadmap</p>
+</div>
+</div>
+<p class="text-body-md text-on-surface-variant mb-6">
+              Constantly expanding my technical horizon to encompass enterprise business intelligence and advanced predictive modeling.
+            </p>
+<div class="flex flex-wrap gap-3">
+<span class="px-3 py-1.5 rounded-lg bg-surface-container-high border border-outline-variant/30 text-label-md text-tertiary flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">trending_up</span> Power BI
+              </span>
+<span class="px-3 py-1.5 rounded-lg bg-surface-container-high border border-outline-variant/30 text-label-md text-tertiary flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">neurology</span> Machine Learning
+              </span>
+<span class="px-3 py-1.5 rounded-lg bg-surface-container-high border border-outline-variant/30 text-label-md text-tertiary flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">smart_toy</span> Deep Learning
+              </span>
+</div>
+</div>
+<div class="mt-6 pt-4 border-t border-outline-variant/20 text-body-sm text-on-surface-variant italic">
+            "Committed to lifelong learning and data-driven impact."
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="py-24 bg-surface-container-low border-t border-outline-variant/20" id="projects">
+<div class="max-w-7xl mx-auto px-space-lg md:px-space-xl">
+<div class="flex flex-col items-center text-center mb-16">
+<span class="text-label-md font-label-md text-tertiary uppercase tracking-widest mb-2">Portfolio Showcase</span>
+<h2 class="text-headline-lg font-headline-lg text-on-surface">Featured Projects</h2>
+<p class="text-body-lg text-on-surface-variant mt-2 max-w-2xl">A curated selection of data analysis case studies spanning Advanced Excel, SQL, and Python.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Project 1 -->
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between group">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A modern abstract dashboard layout displayed on a high-resolution dark monitor screen, featuring colorful data charts, KPI indicator cards, and interactive analytical graphs illustrating artificial intelligence usage trends among professionals." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFjhu95WMF1oOzS78cSpYCcuM55nf3AtuOSYzY63BXQqP_9kXFHZ3Adz2ENW7_TELxyBRVxm0wXtVzgg9ccm6fE-xyGqVkJSeJkRPMazoNezq5D0oNUrHGkAPnWBdGrptFxJm5Aw4IiSH7FhIrcQ1KH7pVvoarUdpcJx3BxeF3IcKIfoZ1eCj2FUqiPViGadgjvoRjYZUe18278rntDOAHB1mv1lH-mfOAlQRRyRg">
+<div class="absolute top-3 right-3 px-3 py-1 rounded bg-surface/90 backdrop-blur-md text-label-sm font-label-sm text-tertiary font-medium">Advanced Excel</div>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-between">
+<div>
+<h3 class="text-headline-md font-headline-md text-on-surface mb-2">AI Usage &amp; Impact on Students &amp; Professionals</h3>
+<p class="text-body-md text-on-surface-variant mb-4">
+                Analyzed ~300 records examining AI adoption patterns. Implemented VLOOKUP/XLOOKUP, 8+ Pivot Tables, 8+ charts, and dynamic KPI cards for holistic insight generation.
+              </p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-label-sm text-on-surface-variant">XLOOKUP</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-label-sm text-on-surface-variant">Pivot Tables</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-label-sm text-on-surface-variant">KPI Cards</span>
+</div>
+</div>
+<div class="pt-4 border-t border-outline-variant/20 flex items-center justify-between">
+<span class="text-body-sm text-on-surface-variant">~300 Records</span>
+<a class="inline-flex items-center gap-1.5 text-label-md text-tertiary hover:underline font-semibold" href="https://github.com/dishadahiya1/ai-usage-impact-analysis" target="_blank">
+                GitHub Link <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between group">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A complex relational database schema visualization glowing softly on a dark technological background, showing interconnected data tables, SQL query lines, and large-scale e-commerce transaction metrics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBq3Iv-hQpjS-elct_tiVlAeItoSGIFX3FnYauSp08zo2viaJhajGXsTaJzjbQRY1Z0MZBMZfnKvBMTNXqz1uz6a3LDiLaha7fOCdbr7M278W8TgIWks9P_prKAr57KyZld2QmcwqPU2DbEGXeh37upJo9dYagzP-oI2yGlmhJCucy70cPG87YobdWVA-eaPVNjMurvMv4ebGZIWUqt8AdHbJQKiNfMxPOt7i3t2x4">
+<div class="absolute top-3 right-3 px-3 py-1 rounded bg-surface/90 backdrop-blur-md text-label-sm font-label-sm text-tertiary font-medium">MySQL</div>
+<div class="absolute top-3 left-3 px-2.5 py-1 rounded bg-error-container text-on-error-container text-label-sm font-semibold">In Progress</div>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-between">
+<div>
+<h3 class="text-headline-md font-headline-md text-on-surface mb-2">Flipkart E-commerce Data Analysis</h3>
+<p class="text-body-md text-on-surface-variant mb-4">
+                Comprehensive relational analysis on 975k+ records across 5 tables. Utilized NULLIF, TRIM, complex Joins, CTEs, and window functions to extract consumer trends.
+              </p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-label-sm text-on-surface-variant">SQL Joins</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-label-sm text-on-surface-variant">CTEs</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-label-sm text-on-surface-variant">Window Functions</span>
+</div>
+</div>
+<div class="pt-4 border-t border-outline-variant/20 flex items-center justify-between">
+<span class="text-body-sm text-on-surface-variant">975k+ Records</span>
+<a class="inline-flex items-center gap-1.5 text-label-md text-tertiary hover:underline font-semibold" href="https://github.com/dishadahiya1/flipkart-sql-data-analysis" target="_blank">
+                GitHub Repository <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between group">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A modern data visualization scatter plot and geographic heatmap created in Python Seaborn, displaying urban housing rental distribution and pricing clusters across a metropolitan city map." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCED4dOk70sx0e-ybe2TltdOM84TO0WyfGKPJpCxXo_x8DnSm1RwxW5XiF2lCTDOvrZHGjDNYSrxJd91m_KjzK8hpGFB33VULoXFm-0m-7mmmFMo8XFk5zAxiEOVpoI_FIwl0Ts4aohu8ku3TjPMJ8jge2avt_K45peKsaCz1OM8e-iqgKMEc-r-GLovCoTBNceeJPK9Dqw4qc4rUr8Do7O1D9u3YaENsaTkl8-CaM">
+<div class="absolute top-3 right-3 px-3 py-1 rounded bg-surface/90 backdrop-blur-md text-label-sm font-label-sm text-tertiary font-medium">Python &amp; Pandas</div>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-between">
+<div>
+<h3 class="text-headline-md font-headline-md text-on-surface mb-2">Airbnb Revenue &amp; Demand Analysis</h3>
+<p class="text-body-md text-on-surface-variant mb-4">
+                Analyzed 10k listings using Pandas, NumPy, Matplotlib, and Seaborn. Evaluated pricing strategies, seasonal demand shifts, and revenue optimization factors.
+              </p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-label-sm text-on-surface-variant">Pandas</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-label-sm text-on-surface-variant">Seaborn</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-label-sm text-on-surface-variant">EDA</span>
+</div>
+</div>
+<div class="pt-4 border-t border-outline-variant/20 flex items-center justify-between">
+<span class="text-body-sm text-on-surface-variant">10k Listings</span>
+<a class="inline-flex items-center gap-1.5 text-label-md text-tertiary hover:underline font-semibold" href="https://www.kaggle.com/code/dishadahiya1/airbnb-revenue-demand-analysis" target="_blank">
+                Kaggle Notebook <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project 4 -->
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between group">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An environmental data science visualization displaying carbon dioxide emission trends with line graphs and industrial sector breakdowns, rendered in crisp clean dark-mode infographics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9Y-Kzt9IfZT1IcyPklmirbCkckDvooOddexw6HdOaz807ZGU8aPCXkBCwzdmX__dp5cGc9yTT8xV__yFcY9pIGroRM0pXlRpIEDAfywDQ-HLHSRbvcgNcNbvVIKxVqE3MIje9UXPCyQewtDKxRa1DRlnhHdanqZUxjqjAUXkQHQejB3_8dJqK-D3qR1uhXImTJnOdksCw70KeTdSR2Pqof8ITfGmIT8NpA1A3j54">
+<div class="absolute top-3 right-3 px-3 py-1 rounded bg-surface/90 backdrop-blur-md text-label-sm font-label-sm text-tertiary font-medium">Python / Pandas</div>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-between">
+<div>
+<h3 class="text-headline-md font-headline-md text-on-surface mb-2">CO₂ Emissions Analysis</h3>
+<p class="text-body-md text-on-surface-variant mb-4">
+                Investigated 7,385 environmental records to uncover global emission patterns. Built clean data pipelines and visual distributions using Matplotlib and Seaborn.
+              </p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-label-sm text-on-surface-variant">NumPy</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-label-sm text-on-surface-variant">Matplotlib</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-label-sm text-on-surface-variant">Data Cleaning</span>
+</div>
+</div>
+<div class="pt-4 border-t border-outline-variant/20 flex items-center justify-between">
+<span class="text-body-sm text-on-surface-variant">7,385 Records</span>
+<a class="inline-flex items-center gap-1.5 text-label-md text-tertiary hover:underline font-semibold" href="https://www.kaggle.com/code/dishadahiya1/co2-emission-analysis" target="_blank">
+                Kaggle Notebook <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project 5 -->
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between group md:col-span-2 lg:col-span-1">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sophisticated hotel revenue management analytical dashboard highlighting booking lead times, cancellation rates, and monthly ADR metrics with polished UI elements." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDim8d6EvbhTWiJ_5M1kpkyANjYrHFFRO94XYIwGJxoZ5ZHGqncdaduUc52PGo_PpTkygDgTvVDvYgCAk_koOdKw3yc901pP6gAfjVKeu73-oWjmao6gUXiKMPg4Z0yXZtsXXGL0BHi4_61TTtpYc2QgFVkVejnZDUJgofA0_f3gyq8qgwpNpduPrvzB3UBuJ0x64L-4JpxrXhNpem2yeQfSp6LrJOfbvkyFXvzDHA">
+<div class="absolute top-3 right-3 px-3 py-1 rounded bg-surface/90 backdrop-blur-md text-label-sm font-label-sm text-tertiary font-medium">Python / Seaborn</div>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-between">
+<div>
+<h3 class="text-headline-md font-headline-md text-on-surface mb-2">Hotel Revenue Management Analysis</h3>
+<p class="text-body-md text-on-surface-variant mb-4">
+                Examined hotel booking patterns, cancellation drivers, and revenue optimization strategies using comprehensive Python exploratory data analysis.
+              </p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-label-sm text-on-surface-variant">Revenue Analytics</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-label-sm text-on-surface-variant">Seaborn</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-label-sm text-on-surface-variant">EDA</span>
+</div>
+</div>
+<div class="pt-4 border-t border-outline-variant/20 flex items-center justify-between">
+<span class="text-body-sm text-on-surface-variant">Hotel Dataset</span>
+<a class="inline-flex items-center gap-1.5 text-label-md text-tertiary hover:underline font-semibold" href="https://www.kaggle.com/code/dishadahiya1/hotel-eda" target="_blank">
+                Kaggle Notebook <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Education Section -->
+<section class="py-24 border-t border-outline-variant/20" id="education">
+<div class="max-w-7xl mx-auto px-space-lg md:px-space-xl">
+<div class="flex flex-col items-center text-center mb-16">
+<span class="text-label-md font-label-md text-tertiary uppercase tracking-widest mb-2">Academic Foundation</span>
+<h2 class="text-headline-lg font-headline-lg text-on-surface">Education &amp; Training</h2>
+</div>
+<div class="max-w-3xl mx-auto space-y-8 relative before:absolute before:inset-0 before:left-4 before:w-0.5 before:bg-outline-variant/30">
+<!-- Timeline Item 1 -->
+<div class="relative pl-10">
+<div class="absolute left-2.5 -translate-x-1/2 top-1.5 w-4 h-4 rounded-full bg-tertiary border-4 border-background"></div>
+<div class="bg-surface-container border border-outline-variant/30 p-6 rounded-xl shadow-lg">
+<span class="text-label-sm font-label-sm text-tertiary font-medium">Aug 2023 - Oct 2026</span>
+<h3 class="text-headline-md font-headline-md text-on-surface mt-1">B.Com (Hons.)</h3>
+<p class="text-body-md text-on-surface-variant font-medium">Galgotias University</p>
+<p class="text-body-md text-on-surface-variant mt-2">
+              Rigorous undergraduate training focused on finance, accounting, corporate governance, and quantitative business principles. Building the commercial foundation necessary for impactful business data analytics.
+            </p>
+</div>
+</div>
+<!-- Timeline Item 2 -->
+<div class="relative pl-10">
+<div class="absolute left-2.5 -translate-x-1/2 top-1.5 w-4 h-4 rounded-full bg-tertiary border-4 border-background animate-pulse"></div>
+<div class="bg-surface-container border border-outline-variant/30 p-6 rounded-xl shadow-lg relative overflow-hidden">
+<div class="absolute top-4 right-4 px-3 py-1 rounded bg-tertiary-container text-on-tertiary-container text-label-sm font-semibold">Ongoing</div>
+<span class="text-label-sm font-label-sm text-tertiary font-medium">Oct 2026 - Present</span>
+<h3 class="text-headline-md font-headline-md text-on-surface mt-1">Post Graduate Programme in Data Science &amp; Analytics with GenAI</h3>
+<p class="text-body-md text-on-surface-variant font-medium">Imarticus Learning</p>
+<p class="text-body-md text-on-surface-variant mt-2">
+              Intensive professional program covering advanced statistical modeling, machine learning algorithms, modern data visualization frameworks, and generative AI applications in business analytics.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Achievements & Activities Section -->
+<section class="py-24 bg-surface-container-low border-t border-outline-variant/20" id="achievements">
+<div class="max-w-7xl mx-auto px-space-lg md:px-space-xl">
+<div class="flex flex-col items-center text-center mb-16">
+<span class="text-label-md font-label-md text-tertiary uppercase tracking-widest mb-2">Leadership &amp; Character</span>
+<h2 class="text-headline-lg font-headline-lg text-on-surface">Achievements &amp; Activities</h2>
+<p class="text-body-lg text-on-surface-variant mt-2 max-w-2xl">Highlighting discipline, commitment, and leadership developed through National Cadet Corps (NCC).</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- NCC A -->
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between group">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A formal ceremonial military parade featuring National Cadet Corps cadets standing at strict attention under bright daylight, symbolizing discipline and dedication." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXTWhhrG7S4Lk_LnUlZ2T-IVgHvFxLaptXDckwx4q6uasekKPVv01vBXCwyh1GKlRF7bD5b0n1Sz84DJU5Xw4Dq0pmN7l8XXvu_2nxoiwqkiPugfWyYgdaS2z-jK_xmwe6L0Z1_liDhyQNLtaMcugTj8-zpq6NvMnFr-rcCYaKa5VVY1dwxacOUcwPNEh7CMTj8zc8rda3etVvj7nLVREc17BjRJictnOi7vq6eok">
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-3 left-3 text-on-surface">
+<span class="px-2.5 py-1 rounded bg-tertiary text-on-tertiary text-label-sm font-bold">NCC</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-headline-md font-headline-md text-on-surface mb-2">NCC A Certificate</h3>
+<p class="text-body-md text-on-surface-variant">
+              Demonstrated foundational military training, teamwork, time management, and commitment to community service during early cadet tenure.
+            </p>
+</div>
+</div>
+<!-- NCC B -->
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between group">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="National Cadet Corps members participating in leadership camp activities, showcasing group cohesion, drill precision, and national pride." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCu9J-Efmo0Rp4SwKHsvLaeIZdyjLT2YRjnQLfchKJyRTfNLGt4d5FINgW5p6V38dRqzXBP9IVUa-xi5eD9nbMwPno9M2xhPGNm-fcUVQGZbCzUdYtYtzuoUucZAuKOnyNAQTHKr-atFwuafBIyKW05Q9THtgGq05rarGFqcexJxcUS9G5UDZXaepzlO2dN278Ucy_pdOPu7UDcT9VTFvNeyZpyYVIUDtUPOl_suKM">
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-3 left-3 text-on-surface">
+<span class="px-2.5 py-1 rounded bg-tertiary text-on-tertiary text-label-sm font-bold">NCC</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-headline-md font-headline-md text-on-surface mb-2">NCC B Certificate</h3>
+<p class="text-body-md text-on-surface-variant">
+              Advanced leadership responsibilities, weapon training fundamentals, tactical discipline, and active participation in institutional camps.
+            </p>
+</div>
+</div>
+<!-- NCC C -->
+<div class="bg-surface-container border border-outline-variant/30 rounded-xl overflow-hidden shadow-xl flex flex-col justify-between group">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A prestigious military award ceremony highlighting high-ranking National Cadet Corps achievers receiving commendation medals for exceptional leadership." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrrOgtB64PaswjRHp2fcA6bn9zisWqGM6M8noVziTxJCVnUOoPxxXirTxfx9ksjZBkko6lDRlZ07KpLQc9SHf9C83YCWuMkhED5DnHK-_Hjhub-07KRB98ceUevZHJ4GSxDGgSPMBws7vgGRAbxfbPgTROw5wDzzUBWgjEFtkiSavP90iAB5aBw65taR6MxnVqVvihc3_TTFQww8X6VdBw_cyuGqY5OXYVO0AaOxU">
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-3 left-3 text-on-surface">
+<span class="px-2.5 py-1 rounded bg-tertiary text-on-tertiary text-label-sm font-bold">NCC</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-headline-md font-headline-md text-on-surface mb-2">NCC C Certificate</h3>
+<p class="text-body-md text-on-surface-variant">
+              The highest NCC certification awarded for exemplary leadership, crisis management, physical endurance, and unwavering national duty.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-24 border-t border-outline-variant/20" id="contact">
+<div class="max-w-4xl mx-auto px-space-lg md:px-space-xl text-center">
+<span class="text-label-md font-label-md text-tertiary uppercase tracking-widest mb-2">Get In Touch</span>
+<h2 class="text-headline-lg font-headline-lg text-on-surface mb-4">Let's Connect</h2>
+<p class="text-body-lg text-on-surface-variant mb-12 max-w-xl mx-auto">
+        I am actively seeking opportunities in data analytics and business intelligence. Whether you have a question or want to discuss potential roles, feel free to reach out!
+      </p>
+<div class="bg-surface-container border border-outline-variant/30 p-8 rounded-2xl shadow-xl flex flex-col items-center gap-6">
+<div class="p-4 rounded-full bg-tertiary-container text-tertiary">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: &quot;FILL&quot; 1;">mail</span>
+</div>
+<div>
+<p class="text-label-md text-on-surface-variant mb-1">Direct Email</p>
+<a class="text-headline-md font-headline-md text-tertiary hover:underline" href="mailto:dishadahiya247@gmail.com">
+            dishadahiya247@gmail.com
+          </a>
+</div>
+<div class="flex items-center gap-4 pt-4 border-t border-outline-variant/30 w-full justify-center">
+<a aria-label="LinkedIn" class="p-3 rounded-full bg-surface-container-high hover:bg-tertiary hover:text-on-tertiary text-on-surface-variant transition-all" href="https://www.linkedin.com/in/dishadahiya1/" target="_blank">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a aria-label="GitHub" class="p-3 rounded-full bg-surface-container-high hover:bg-tertiary hover:text-on-tertiary text-on-surface-variant transition-all" href="https://github.com/dishadahiya1" target="_blank">
+<span class="material-symbols-outlined">code</span>
+</a>
+<a aria-label="Kaggle" class="p-3 rounded-full bg-surface-container-high hover:bg-tertiary hover:text-on-tertiary text-on-surface-variant transition-all" href="https://www.kaggle.com/dishadahiya1" target="_blank">
+<span class="material-symbols-outlined">database</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full bg-surface-container-lowest border-t border-outline-variant/30">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-space-lg md:px-space-xl py-space-xl max-w-7xl mx-auto gap-space-md">
+<div class="flex flex-col items-center md:items-start gap-1">
+<span class="text-headline-sm font-headline-sm font-bold text-on-surface">Disha Dahiya</span>
+<p class="text-body-sm text-on-surface-variant">Data Analyst</p>
+</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-body-sm text-on-surface-variant hover:text-tertiary transition-colors" href="#about">About</a>
+<a class="text-body-sm text-on-surface-variant hover:text-tertiary transition-colors" href="#skills">Skills</a>
+<a class="text-body-sm text-on-surface-variant hover:text-tertiary transition-colors" href="#projects">Projects</a>
+<a class="text-body-sm text-on-surface-variant hover:text-tertiary transition-colors" href="#education">Education</a>
+<a class="text-body-sm text-on-surface-variant hover:text-tertiary transition-colors" href="#contact">Contact</a>
+</div>
+<p class="text-body-sm text-on-surface-variant text-center md:text-right" id="copyright-text">© 2026 Disha Dahiya. Crafted with precision &amp; code.</p>
+</div>
+</footer>
+<script>
+    // Theme toggle logic
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const htmlElement = document.documentElement;
+
+    themeToggleBtn.addEventListener('click', () => {
+      if (htmlElement.classList.contains('dark')) {
+        htmlElement.classList.remove('dark');
+        themeIcon.textContent = 'light_mode';
+      } else {
+        htmlElement.classList.add('dark');
+        themeIcon.textContent = 'dark_mode';
+      }
+    });
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Dynamic copyright year
+    const copyrightEl = document.getElementById('copyright-text');
+    const currentYear = new Date().getFullYear();
+    copyrightEl.innerHTML = `&copy; ${currentYear} Disha Dahiya. Crafted with precision & code.`;
+  </script>
+
+
+</body></html>
